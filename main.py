@@ -61,6 +61,12 @@ def gate_failures(text):
         failures.append("entry must open in the cat's own voice")
     if "sorry" in text.lower():
         failures.append("the cat is not sorry")
+    # One clean sweep: a single sentence, ending on the verdict's full
+    # stop, with the mug's slogan quoted exactly once.
+    if not text.endswith("."):
+        failures.append("entry must land on a full stop")
+    if text.count("'World's Best Human'") != 1:
+        failures.append("the mug's slogan must appear once, quoted")
     try:
         text.encode("utf-8")
     except UnicodeEncodeError:
