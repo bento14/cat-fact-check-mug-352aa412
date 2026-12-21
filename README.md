@@ -15,3 +15,9 @@ Candidate generation and the internal head-to-head gate are recorded
 in `CANDIDATES.md`.
 
 MIT licensed; see `LICENSE`.
+
+![make.fun](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412.svg)
+![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412/bento14/cat-fact-check-mug-352aa412/rank.svg)
+![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412/bento14/cat-fact-check-mug-352aa412/reward.svg)
+
+Bounty: [bounty page](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412)
